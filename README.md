@@ -1,1 +1,1 @@
-# DL26-MAVRLwithRanking
+# Extended Version of MAVRL: added rankings as feedback type
