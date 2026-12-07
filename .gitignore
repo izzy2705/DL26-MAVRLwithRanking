@@ -1,0 +1,135 @@
+# Virtual environment
+.env/
+.venv/
+env/
+venv/
+ENV/
+.conda/
+*.conda
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+*.so
+
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+wheels/
+
+# Model checkpoints and local results
+outputs/
+/vendor/results/
+checkpoints/
+artifacts/
+runs/
+wandb/
+mlruns/
+tensorboard/
+lightning_logs/
+dataset_cache/
+dataset_cache_old/
+
+events.out.tfevents.*
+
+#mavrl I don't need
+docs/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+.profile_default/
+ipython_config.py
+*.nbconvert.ipynb
+
+# Logs and temporary files
+*.log
+*.out
+*.err
+*.bak
+*.swp
+*.swo
+*.tmp
+
+logs/
+tmp/
+temp/
+
+# Trained models and serialized objects
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+
+# Generated datasets
+/data/raw/
+/data/generated/
+/data/processed/
+
+
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.tgz
+*.7z
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing / Coverage / Linting
+.coverage
+.coverage.*
+*.cover
+coverage.xml
+htmlcov/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+nosetests.xml
+
+# Nested Git metadata
+/vendor/.git/
+
+# Explicitly included expert policies
+#!/vendor/mavrl/expert_policies/**/best_model.zip
+
+# Explicitly included pretrained demo models
+#!/pretrained/
+#!/pretrained/**/*.pt
+#!/pretrained/**/*.pth
+#!/pretrained/**/*.zip
+#!/pretrained/**/*.json
+
+# Environment configuration
+!environment.yml
+!requirements.txt
