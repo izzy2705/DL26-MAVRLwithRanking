@@ -69,6 +69,11 @@ class MultiFeedbackTypeModel(nn.Module):
             prefs = kwargs[DataKey.PREFERENCE]
             beta = kwargs[DataKey.RATIONALITY][0]
             nll = head(r_samples, valid, beta, prefs)
+        #next elif added
+        elif fb_type == FeedbackType.RANK:
+            ranking = kwargs[DataKey.RANKING]
+            beta = kwargs[DataKey.RATIONALITY][0]
+            nll = head(r_samples, valid, beta, ranking)
         elif fb_type == FeedbackType.DEMO:
             beta = kwargs[DataKey.RATIONALITY][0]
             nll = head(acts_curr, q_curr, beta, valid)

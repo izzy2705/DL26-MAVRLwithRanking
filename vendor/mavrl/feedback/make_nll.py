@@ -3,6 +3,8 @@ from mavrl.feedback.pref import PreferenceModule
 from mavrl.feedback.demo import DemonstrationsDecoder
 from mavrl.feedback.rate import RatingModule
 from mavrl.feedback.stop import StopModule
+#added next line
+from mavrl.feedback.rank import RankingModule
 
 def make_nll(fb_type: FeedbackType, **kwargs):
     if fb_type == FeedbackType.PREF:
@@ -13,5 +15,8 @@ def make_nll(fb_type: FeedbackType, **kwargs):
         return RatingModule()
     elif fb_type == FeedbackType.STOP:
         return StopModule()
+    #added next 2 lines
+    elif fb_type == FeedbackType.RANK:
+        return RankingModule()
     else:
         raise ValueError(f"Invalid feedback type: {fb_type.value}")

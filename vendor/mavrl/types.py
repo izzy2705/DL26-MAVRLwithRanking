@@ -43,3 +43,5 @@ class FeedbackType(str, Enum):
     DEMO = "demo"
     RATE = "rating"
     STOP = "stop"
+    #added next line
+    RANK = "ranking"
