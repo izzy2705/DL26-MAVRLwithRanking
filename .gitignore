@@ -1,18 +1,9 @@
-# Virtual environment
-.env/
+#original gitignore from mavrl repo, with some additions 
+
 .venv/
-env/
-venv/
-ENV/
-.conda/
-*.conda
-
-# Python
 __pycache__/
-*.pyc
-.pytest_cache/
-
-*.so
+*.py[cod]
+.streamlit/secrets.toml
 
 *.egg
 *.egg-info/
@@ -21,7 +12,7 @@ dist/
 build/
 wheels/
 
-# Model checkpoints and local results
+#model checkpoints and local results
 outputs/
 /vendor/results/
 checkpoints/
@@ -39,16 +30,13 @@ events.out.tfevents.*
 #mavrl I don't need
 docs/
 
-# Streamlit secrets
-.streamlit/secrets.toml
-
-# Jupyter / IPython
+#jupyter / IPython
 .ipynb_checkpoints/
 .profile_default/
 ipython_config.py
 *.nbconvert.ipynb
 
-# Logs and temporary files
+#logs and temporary files
 *.log
 *.out
 *.err
@@ -61,7 +49,7 @@ logs/
 tmp/
 temp/
 
-# Trained models and serialized objects
+#trained models and serialized objects
 *.pt
 *.pth
 *.ckpt
@@ -73,7 +61,7 @@ temp/
 *.h5
 *.hdf5
 
-# Generated datasets
+#datasets
 /data/raw/
 /data/generated/
 /data/processed/
@@ -85,25 +73,25 @@ temp/
 *.sqlite
 *.sqlite3
 
-# Archives
+#archives
 *.zip
 *.tar
 *.gz
 *.tgz
 *.7z
 
-# IDE / Editor
+#IDE / Editor
 .vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
 
-# Operating system
+#operating system
 .DS_Store
 Thumbs.db
 Desktop.ini
 
-# Testing / Coverage / Linting
+#testing / Coverage / Linting
 .coverage
 .coverage.*
 *.cover
@@ -117,19 +105,9 @@ htmlcov/
 .nox/
 nosetests.xml
 
-# Nested Git metadata
+#nested git metadata
 /vendor/.git/
 
-# Explicitly included expert policies
-#!/vendor/mavrl/expert_policies/**/best_model.zip
-
-# Explicitly included pretrained demo models
-#!/pretrained/
-#!/pretrained/**/*.pt
-#!/pretrained/**/*.pth
-#!/pretrained/**/*.zip
-#!/pretrained/**/*.json
-
-# Environment configuration
+#environment configuration
 !environment.yml
 !requirements.txt
