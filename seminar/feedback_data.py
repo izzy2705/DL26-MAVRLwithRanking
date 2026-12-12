@@ -52,19 +52,19 @@ def make_bank(lake, seed=42, k=3, capacity=MAX_BUDGET, length=8):
             D.TERMINAL: torch.as_tensor(raw['terminal'], dtype=torch.bool),
         }
         if fb == F.PREF:
-            batch[D.PREFERENCE] = pref.sample(rews, valid, beta, generator=g)
+            batch[D.PREFERENCE] = pref.sample(rews, valid, beta, normalize_by_length=False, generator=g)
         elif fb == F.RATE:
             # Fixed synthetic annotator; decoder learns its own thresholds.
             cuts = tensor([-.25, -.07, .07, .25])
-            batch[D.RATING] = rate.sample(rews, valid, cuts, generator=g)
+            batch[D.RATING] = rate.sample(rews, valid, cuts, normalize_by_length=False, generator=g)
         elif fb == F.STOP:
             lam, rho = tensor(.5), tensor(.9)
             batch[D.STOP_TIME] = stop.sample(
                 tensor(lake.q_true[raw['s']]), batch[D.ACTS], valid,
                 lam, rho, generator=g)
         elif fb == F.RANK:
-            scores = aggregate_rewards(rews, valid)
-            # Gumbel-max ranking is an exact PL draw (no ties almost surely).
+            scores = aggregate_rewards(rews, valid, normalize_by_length=False)
+            # Gumbel-max ranking is an exact PL draw (no ties almost surely)
             noise = rng.gumbel(size=tuple(scores.shape))
             order = np.argsort(-(float(beta) * scores.numpy() + noise), axis=-1)
             batch[D.RANKING] = torch.as_tensor(order, dtype=torch.long)

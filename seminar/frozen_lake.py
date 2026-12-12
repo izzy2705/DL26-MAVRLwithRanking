@@ -20,9 +20,9 @@ class Lake:
                 for p, ns, _, _ in base.P[int(s)][a]:
                     self.P[s, a, ns] += p
         env.close()
-        # Custom reward on entering the next state; not the Gym default.
+        # Custom reward on entering the next state - not the Gym default
         reward_by_tile = np.where(self.tiles == 'G', 1.,
-                                  np.where(self.tiles == 'H', -1., -.01))
+                                  np.where(self.tiles == 'H', -1., -.1))
         self.R = np.broadcast_to(reward_by_tile, self.P.shape).copy()
         self.eye_s = np.eye(self.S)
         self.eye_a = np.eye(self.A)

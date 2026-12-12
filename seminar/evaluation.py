@@ -12,9 +12,30 @@ def evaluate(lake, model):
     mean = mean.squeeze(-1).numpy()
     std = (.5 * logvar.squeeze(-1)).exp().numpy()
     policy = lake.policy(mean)
+    print("\nLearned policy:")
+    print(policy.reshape(4, 4))
+
+    print("\nEvaluation with learned reward:")
+    print(lake.evaluate(policy))
+
+    print("\nGround-truth reference:")
+    print(lake.evaluate(lake.policy(lake.R)))
+
+    print("\nTransitions under learned policy:")
+    for s in lake.live:
+        a = policy[s]
+        for ns in range(lake.S):
+            if lake.P[s, a, ns] > 0:
+                print(
+                    f"State {s:2d} -> {ns:2d} | "
+                    f"Reward: {mean[s, a, ns]:+.4f}"
+                )
     # Average incoming conditional means / standard deviations using P weights.
     # These are descriptive heatmaps, not the variance of a mixture distribution.
     weights = lake.P.sum(axis=(0, 1))
+    print(mean[lake.live][:, :, :].std(axis=-1).max())      # sollte deutlich > 0 sein
+    print(mean[14, 2, 15], mean[:, :, 5].mean()) # Ziel-Reward vs. Loch-Reward (Indizes bei der 4x4-Map: G=15, H=5, 7, 11, 12)
+    
     def incoming(x):
         values = (lake.P * x).sum(axis=(0, 1))
         return np.divide(values, weights, out=np.full_like(values, np.nan), where=weights > 0)
