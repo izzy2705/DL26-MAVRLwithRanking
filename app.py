@@ -54,7 +54,8 @@ with st.sidebar.form('configuration'):
     k = st.slider('Trajectories per ranking', 2, 5, 3)
     seed = int(st.number_input('Seed', 0, 9999, 42))
     steps = st.slider('Optimizer steps', 50, 1500, 600, 50)
-    slippery = st.checkbox('Slippery dynamics', False)
+    #slippery = st.checkbox('Slippery dynamics', False)   #wieder einkommentieren um Schalter anzuzeigen
+    slippery = False                                        #dann diese Zeile auskommentieren
     compare = st.checkbox('Compare with pairwise conversion', True)
     submitted = st.form_submit_button('Lets gooo', type='primary')
 
