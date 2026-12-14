@@ -1,11 +1,11 @@
 from torch import nn
 from typing import Any
-from mavrl.feedback.base import FeedbackModule
-from mavrl.priors import kl_div_std_normal
-from mavrl.encoder.reward_encoder import BaseRewardEncoder
-from mavrl.losses import td_error_regularizer
-from mavrl.types import FeedbackType
-from mavrl.types import DataKey
+from vendor.mavrl.feedback.base import FeedbackModule
+from vendor.mavrl.priors import kl_div_std_normal
+from vendor.mavrl.encoder.reward_encoder import BaseRewardEncoder
+from vendor.mavrl.losses import td_error_regularizer
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl.types import DataKey
 
 
 class MultiFeedbackTypeModel(nn.Module):

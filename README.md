@@ -157,13 +157,6 @@ The original MAVRL implementation is included in `vendor/` and has been extended
 - [Original paper](https://proceedings.mlr.press/v306/baur26a.html)
 - [Original GitHub repository](https://github.com/rabaur/mavrl)
 
-```bibtex
-@inproceedings{baur2026mavrl,
-  title={MAVRL: Learning Reward Functions from Multiple Feedback Types with Amortized Variational Inference},
-  author={Baur, Rapha\"el and Metz, Yannick and Gkoulta, Maria and El-Assady, Mennatallah and Ramponi, Giorgia and Kleine Buening, Thomas},
-  booktitle={International Conference on Machine Learning (ICML)},
-  year={2026},
-}
-```
+Baur, R., Metz, Y., Gkoulta, M., El-Assady, M., Ramponi, G., & Kleine Buening, T. (2026). MAVRL: Learning Reward Functions from Multiple Feedback Types with Amortized Variational Inference. Proceedings of the 43rd International Conference on Machine Learning (ICML), PMLR 306, 7124–7143.
 
 The original MAVRL implementation is distributed under the MIT License. All original copyright and license notices must be retained.

@@ -1,7 +1,7 @@
 import torch
 import torch.nn.functional as F
-from mavrl.feedback.base import FeedbackModule
-from mavrl.feedback._aggregate import aggregate_rewards
+from vendor.mavrl.feedback.base import FeedbackModule
+from vendor.mavrl.feedback._aggregate import aggregate_rewards
 
 
 def ordered_logits(scores, beta, ranking):
