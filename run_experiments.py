@@ -1,4 +1,4 @@
-"""Reproducible, paired-seed comparison at a fixed total budget. Run from the project root."""
+"""Reproducible, paired-seed comparison at a fixed total budget. Exports raw and aggregated results. Run from the project root."""
 import argparse
 import csv
 from pathlib import Path

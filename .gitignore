@@ -13,7 +13,6 @@ build/
 wheels/
 
 #model checkpoints and local results
-outputs/
 /vendor/results/
 checkpoints/
 artifacts/

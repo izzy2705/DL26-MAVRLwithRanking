@@ -1,4 +1,7 @@
-"""New MAVRL feedback head. Installed as mavrl/feedback/rank.py."""
+"""
+standalone ranking likelihood implementation using the vendored MAVRL package
+New MAVRL feedback head. Installed as mavrl/feedback/rank.py
+"""
 import torch
 import torch.nn.functional as F
 from vendor.mavrl.feedback.base import FeedbackModule

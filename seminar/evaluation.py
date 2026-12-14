@@ -5,7 +5,7 @@ from .feedback_data import tensor
 from .frozen_lake import GAMMA
 
 def random_return(lake, horizon=100):
-    """Diskontierter GT-Return der uniform zufälligen Policy von S aus."""
+    """Discounted ground-truth return of the uniform random policy starting at S"""
     p = lake.P.mean(axis=1)                          #transitions with uniform action selection
     r = (lake.P * lake.R).sum(-1).mean(-1)           #expected reward with uniform action selection
     mass = lake.eye_s[lake.start].copy()
@@ -45,8 +45,8 @@ def evaluate(lake, model):
     # Average incoming conditional means / standard deviations using P weights.
     # These are descriptive heatmaps, not the variance of a mixture distribution.
     weights = lake.P.sum(axis=(0, 1))
-    print(mean[lake.live][:, :, :].std(axis=-1).max())      # sollte deutlich > 0 sein
-    print(mean[14, 2, 15], mean[:, :, 5].mean()) # Ziel-Reward vs. Loch-Reward (Indizes bei der 4x4-Map: G=15, H=5, 7, 11, 12)
+    print(mean[lake.live][:, :, :].std(axis=-1).max())      #should be clearly > 0
+    print(mean[14, 2, 15], mean[:, :, 5].mean())    #goal reward vs. hole reward (4x4 map indices: G=15, H=5, 7, 11, 12)
 
     def incoming(x):
         values = (lake.P * x).sum(axis=(0, 1))

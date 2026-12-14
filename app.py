@@ -1,4 +1,7 @@
-"""Launch from project root: python -m streamlit run app.py."""
+"""
+interactive Streamlit interface for training and comparing feedback configurations
+Launch from project root: python -m streamlit run app.py
+"""
 import matplotlib.pyplot as plt
 import numpy as np
 import streamlit as st
@@ -54,11 +57,12 @@ with st.sidebar.form('configuration'):
     k = st.slider('Trajectories per ranking', 2, 5, 3)
     seed = int(st.number_input('Seed', 0, 9999, 42))
     steps = st.slider('Optimizer steps', 50, 1500, 600, 50)
-    #slippery = st.checkbox('Slippery dynamics', False)   #wieder einkommentieren um Schalter anzuzeigen
-    slippery = False                                        #dann diese Zeile auskommentieren
+    #slippery = st.checkbox('Slippery dynamics', False)  
+    slippery = False                                       
     compare = st.checkbox('Compare with pairwise conversion', True)
     submitted = st.form_submit_button('Lets gooo', type='primary')
 
+#train new models and retain the previous run for comparison
 if submitted:
     if sum(budgets.values()) == 0:
         st.error('Enable at least one feedback type with a positive budget.')
@@ -81,6 +85,7 @@ if submitted:
 
 
 def plot_result(result, tiles, ranges):
+    """Display reward means, conditional standard deviations and the planned policy on shared scales."""
     fig, axes = plt.subplots(1, 3, figsize=(9, 3.1), constrained_layout=True)
     for ax, key, title, cmap in zip(axes[:2], ['mean_map', 'std_map'], ['Mean reward (incoming)', 'Mean conditional std.'], ['coolwarm', 'viridis']):
         arr = result[key].reshape(4, 4)

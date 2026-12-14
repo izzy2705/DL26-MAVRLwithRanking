@@ -1,8 +1,8 @@
-from mavrl.types import FeedbackType
-from mavrl.feedback.pref import PreferenceModule
-from mavrl.feedback.demo import DemonstrationsDecoder
-from mavrl.feedback.rate import RatingModule
-from mavrl.feedback.stop import StopModule
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl.feedback.pref import PreferenceModule
+from vendor.mavrl.feedback.demo import DemonstrationsDecoder
+from vendor.mavrl.feedback.rate import RatingModule
+from vendor.mavrl.feedback.stop import StopModule
 #added next line
 from mavrl.feedback.rank import RankingModule
 
