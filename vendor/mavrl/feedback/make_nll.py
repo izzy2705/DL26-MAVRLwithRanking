@@ -4,7 +4,7 @@ from vendor.mavrl.feedback.demo import DemonstrationsDecoder
 from vendor.mavrl.feedback.rate import RatingModule
 from vendor.mavrl.feedback.stop import StopModule
 #added next line
-from mavrl.feedback.rank import RankingModule
+from vendor.mavrl.feedback.rank import RankingModule
 
 def make_nll(fb_type: FeedbackType, **kwargs):
     if fb_type == FeedbackType.PREF:

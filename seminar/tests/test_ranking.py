@@ -1,8 +1,8 @@
 import itertools
 import math
 import torch
-from mavrl.feedback.rank import RankingModule, ranking_log_prob, pairwise_log_score
-from mavrl.feedback.pref import PreferenceModule
+from vendor.mavrl.feedback.rank import RankingModule, ranking_log_prob, pairwise_log_score
+from vendor.mavrl.feedback.pref import PreferenceModule
 
 
 def test_normalization():

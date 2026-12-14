@@ -1,7 +1,7 @@
 import numpy as np
-from mavrl.evaluation.epic import canonically_shaped_reward, epic_distance
-from mavrl.envs.grid_env.rewards import reward_factory
-from mavrl.utils.reward import shape
+from vendor.mavrl.evaluation.epic import canonically_shaped_reward, epic_distance
+from vendor.mavrl.envs.grid_env.rewards import reward_factory
+from vendor.mavrl.utils.reward import shape
 
 def test_random_potential():
 

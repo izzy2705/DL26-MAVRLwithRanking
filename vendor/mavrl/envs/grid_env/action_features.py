@@ -1,5 +1,5 @@
 import numpy as np
-from mavrl.utils.feature_transforms import to_one_hot
+from vendor.mavrl.utils.feature_transforms import to_one_hot
 
 
 def action_feature_factory(feature_type: str, n_actions: int):

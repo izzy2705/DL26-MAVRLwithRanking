@@ -6,14 +6,14 @@ import numpy as np
 from pathlib import Path
 from matplotlib import cm
 
-from mavrl_experiments.file_queue import FileTaskQueue, ExperimentStatus
+from vendor.mavrl_experiments.file_queue import FileTaskQueue, ExperimentStatus
 
-from mavrl_experiments.utils import (
+from vendor.mavrl_experiments.utils import (
     get_feedback_config_key,
     derive_feedback_combination,
     compute_aggregated_metric,
 )
-from mavrl.types import FeedbackType
+from vendor.mavrl.types import FeedbackType
 
 def _generate_all_feedback_combinations() -> list[tuple[str, dict[FeedbackType, bool]]]:
     """

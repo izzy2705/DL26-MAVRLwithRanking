@@ -14,9 +14,9 @@ import sys
 import numpy as np
 import torch
 
-from mavrl.data.utils import derive_seed
-from mavrl.types import FeedbackType
-from mavrl.utils.reproducibility import seed_everything
+from vendor.mavrl.data.utils import derive_seed
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl.utils.reproducibility import seed_everything
 
 
 # ── seed_everything ──────────────────────────────────────────────────────────

@@ -17,35 +17,35 @@ import gymnasium as gym
 import torch
 import wandb
 
-from mavrl.encoder.averaged_reward_encoder import (
+from vendor.mavrl.encoder.averaged_reward_encoder import (
     load_averaged_encoder,
     reconstruct_reward_encoder,
 )
-from mavrl.encoder.feature_modules import MLPFeatureModule
-from mavrl.encoder.reward_encoder import RewardEncoder
-from mavrl.envs.env_types import TabularEnv
-from mavrl.envs.make_env import make_env
-from mavrl.evaluation.epic import evaluate_epic_distance
-from mavrl.evaluation.regret import (
+from vendor.mavrl.encoder.feature_modules import MLPFeatureModule
+from vendor.mavrl.encoder.reward_encoder import RewardEncoder
+from vendor.mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.envs.make_env import make_env
+from vendor.mavrl.evaluation.epic import evaluate_epic_distance
+from vendor.mavrl.evaluation.regret import (
     regret_non_tabular,
     regret_tabular,
     regret_tabular_imitation,
 )
-from mavrl.learned_reward_wrapper import LearnedRewardWrapper
-from mavrl.feedback.make_nll import make_nll
-from mavrl.multi_fb_model import MultiFeedbackTypeModel
-from mavrl.types import FeedbackType
-from mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
-from mavrl.utils.gym import get_act_dim, get_obs_dim
-from mavrl.utils.policies import (
+from vendor.mavrl.learned_reward_wrapper import LearnedRewardWrapper
+from vendor.mavrl.feedback.make_nll import make_nll
+from vendor.mavrl.multi_fb_model import MultiFeedbackTypeModel
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
+from vendor.mavrl.utils.gym import get_act_dim, get_obs_dim
+from vendor.mavrl.utils.policies import (
     NeuralQValueModel,
     PPOExpert,
     QValueExpert,
     create_policy,
 )
-from mavrl.utils.reproducibility import seed_everything
-from mavrl.utils.retrain_ppo_cli import add_retrain_ppo_arguments, retrain_ppo_settings_from_args
-from mavrl.utils.sb3 import train_ppo
+from vendor.mavrl.utils.reproducibility import seed_everything
+from vendor.mavrl.utils.retrain_ppo_cli import add_retrain_ppo_arguments, retrain_ppo_settings_from_args
+from vendor.mavrl.utils.sb3 import train_ppo
 
 
 def load_checkpoint(checkpoint_path: Path) -> dict:

@@ -20,7 +20,7 @@ import pytest
 import torch
 import torch.nn.functional as F
 
-from mavrl.feedback.rate import RatingModule, log_probs
+from vendor.mavrl.feedback.rate import RatingModule, log_probs
 
 
 # --------------------------------------------------------------------------- #

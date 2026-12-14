@@ -4,11 +4,11 @@ import gymnasium as gym
 import numpy as np
 import torch
 
-from mavrl.data.base_dataset import BaseFeedbackDataset, slide_demo_data
-from mavrl.data.diagnostics import print_demonstration_stats
-from mavrl.feedback.demo import sample as sample_demonstrations
-from mavrl.types import DataKey, FeedbackType
-from mavrl.utils.torch_utils import to_torch
+from vendor.mavrl.data.base_dataset import BaseFeedbackDataset, slide_demo_data
+from vendor.mavrl.data.diagnostics import print_demonstration_stats
+from vendor.mavrl.feedback.demo import sample as sample_demonstrations
+from vendor.mavrl.types import DataKey, FeedbackType
+from vendor.mavrl.utils.torch_utils import to_torch
 
 
 class DemonstrationDataset(BaseFeedbackDataset):

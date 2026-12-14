@@ -10,7 +10,7 @@ via the ``VARIANT`` env var / ``--variant`` flag in the fixed-allocation
 launcher and table builder.
 """
 
-from mavrl_experiments.config_loader import load_optuna_config
+from vendor.mavrl_experiments.config_loader import load_optuna_config
 
 _base = load_optuna_config("grid_cliff")
 

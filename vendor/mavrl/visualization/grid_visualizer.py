@@ -2,14 +2,14 @@ import torch
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.colors import LogNorm
-from mavrl.envs.grid_env.env import GridEnv
-from mavrl.utils.math import log_var_to_std
-from mavrl.envs.grid_env.actions import Action
-from mavrl.utils.torch_utils import to_numpy
-from mavrl.utils.feature_transforms import get_feature_combinations
-from mavrl.multi_fb_model import MultiFeedbackTypeModel
-from mavrl.types import FeedbackType, DataKey
-from mavrl.visualization.hinton import draw_hinton_diagram
+from vendor.mavrl.envs.grid_env.env import GridEnv
+from vendor.mavrl.utils.math import log_var_to_std
+from vendor.mavrl.envs.grid_env.actions import Action
+from vendor.mavrl.utils.torch_utils import to_numpy
+from vendor.mavrl.utils.feature_transforms import get_feature_combinations
+from vendor.mavrl.multi_fb_model import MultiFeedbackTypeModel
+from vendor.mavrl.types import FeedbackType, DataKey
+from vendor.mavrl.visualization.hinton import draw_hinton_diagram
 
 
 HINTON_LEGEND_TEXT = (

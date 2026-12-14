@@ -18,8 +18,8 @@ import seaborn as sns
 from matplotlib.offsetbox import AnnotationBbox, OffsetImage
 from PIL import Image
 
-from mavrl_experiments.utils import compute_aggregated_metric, load_experiment_data
-from mavrl.visualization.feedback_palettes import FEEDBACK_PALETTE, HUE_ORDER_SELECTED
+from vendor.mavrl_experiments.utils import compute_aggregated_metric, load_experiment_data
+from vendor.mavrl.visualization.feedback_palettes import FEEDBACK_PALETTE, HUE_ORDER_SELECTED
 ICON_DIR = REPO_ROOT / "results" / "figures" / "fb_combo_tags_png"
 NORM_PATH = REPO_ROOT / "results" / "normalization_values.json"
 OUT_DIR = REPO_ROOT / "results" / "figures"

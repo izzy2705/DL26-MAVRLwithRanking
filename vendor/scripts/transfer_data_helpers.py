@@ -19,7 +19,7 @@ import pandas as pd
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
-from mavrl_experiments.utils import load_experiment_data  # noqa: E402
+from vendor.mavrl_experiments.utils import load_experiment_data  # noqa: E402
 
 EXPERIMENTS_DIR = REPO_ROOT / "experiments"
 

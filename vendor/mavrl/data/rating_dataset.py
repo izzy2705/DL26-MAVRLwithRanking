@@ -4,14 +4,14 @@ import gymnasium as gym
 import numpy as np
 import torch
 
-from mavrl.data.base_dataset import BaseFeedbackDataset, _slice_data
-from mavrl.data.diagnostics import print_rating_diagnostics, print_rating_stats
-from mavrl.feedback.rate import build_queries as build_rating_queries
-from mavrl.feedback.rate import sample as sample_ratings
-from mavrl.types import DataKey, FeedbackType
-from mavrl.utils.gym import get_undiscounted_return
-from mavrl.utils.policies import Expert
-from mavrl.utils.torch_utils import to_torch
+from vendor.mavrl.data.base_dataset import BaseFeedbackDataset, _slice_data
+from vendor.mavrl.data.diagnostics import print_rating_diagnostics, print_rating_stats
+from vendor.mavrl.feedback.rate import build_queries as build_rating_queries
+from vendor.mavrl.feedback.rate import sample as sample_ratings
+from vendor.mavrl.types import DataKey, FeedbackType
+from vendor.mavrl.utils.gym import get_undiscounted_return
+from vendor.mavrl.utils.policies import Expert
+from vendor.mavrl.utils.torch_utils import to_torch
 
 
 def compute_quantile_cutpoints(returns: np.ndarray, num_categories: int) -> np.ndarray:

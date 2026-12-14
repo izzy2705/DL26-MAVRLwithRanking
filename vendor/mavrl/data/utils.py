@@ -1,14 +1,14 @@
 import numpy as np
 from typing import Any, Optional, Callable
 from numpy.typing import NDArray
-from mavrl.types import DataKey, Trajectory
+from vendor.mavrl.types import DataKey, Trajectory
 import gymnasium as gym
 from stable_baselines3.common.vec_env import DummyVecEnv
 from tqdm import tqdm
 import random
 import hashlib
-from mavrl.utils.feature_transforms import apply_transform
-from mavrl.utils.policies import Expert
+from vendor.mavrl.utils.feature_transforms import apply_transform
+from vendor.mavrl.utils.policies import Expert
 
 def _valid_mean_return(seg: Trajectory) -> float:
     """Mean reward over valid timesteps (aligned with ``PreferenceDecoder``)."""

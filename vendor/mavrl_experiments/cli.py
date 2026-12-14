@@ -31,17 +31,17 @@ import csv
 import sys
 from pathlib import Path
 
-from mavrl_experiments.config_loader import (
+from vendor.mavrl_experiments.config_loader import (
     load_experiment_config,
     list_configs,
     config_root,
 )
-from mavrl_experiments.file_queue import FileTaskQueue, ExperimentStatus
-from mavrl_experiments.select_best import (
+from vendor.mavrl_experiments.file_queue import FileTaskQueue, ExperimentStatus
+from vendor.mavrl_experiments.select_best import (
     get_best_config_per_feedback_combo,
     print_best_experiments,
 )
-from mavrl_experiments.utils import (
+from vendor.mavrl_experiments.utils import (
     AGGREGATE_METHODS,
     load_experiment_data,
     get_available_metrics,
@@ -49,7 +49,7 @@ from mavrl_experiments.utils import (
     apply_config_filters,
     derive_feedback_combination,
 )
-from mavrl_experiments.table import (
+from vendor.mavrl_experiments.table import (
     build_concise_table_df,
     build_exhaustive_table_df,
     export_table,

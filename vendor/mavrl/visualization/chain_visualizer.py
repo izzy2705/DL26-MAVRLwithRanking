@@ -10,11 +10,11 @@ import torch
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
-from mavrl.envs.chain_env.env import ChainEnv
-from mavrl.utils.math import log_var_to_std
-from mavrl.utils.torch_utils import to_numpy
-from mavrl.utils.feature_transforms import get_feature_combinations
-from mavrl.multi_fb_model import MultiFeedbackTypeModel
+from vendor.mavrl.envs.chain_env.env import ChainEnv
+from vendor.mavrl.utils.math import log_var_to_std
+from vendor.mavrl.utils.torch_utils import to_numpy
+from vendor.mavrl.utils.feature_transforms import get_feature_combinations
+from vendor.mavrl.multi_fb_model import MultiFeedbackTypeModel
 
 
 def vis_chain_env(

@@ -20,14 +20,14 @@ import os
 import sys
 from pathlib import Path
 
-from mavrl_experiments.camera_ready import load_camera_ready_best
-from mavrl_experiments.optuna_budget_table import (
+from vendor.mavrl_experiments.camera_ready import load_camera_ready_best
+from vendor.mavrl_experiments.optuna_budget_table import (
     extract_numeric,
     format_value,
     load_normalization,
     load_study_best,
 )
-from mavrl_experiments.optuna_search import load_env_config
+from vendor.mavrl_experiments.optuna_search import load_env_config
 
 
 # ── Constants (mirror launch_equal_budget_table.sh) ─────────────────────────

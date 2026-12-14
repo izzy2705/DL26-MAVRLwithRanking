@@ -1,9 +1,9 @@
 import torch
 import numpy as np
 import matplotlib.pyplot as plt
-from mavrl.multi_fb_model import MultiFeedbackTypeModel
-from mavrl.utils.math import log_var_to_std
-from mavrl.utils.torch_utils import get_model_device, to_numpy
+from vendor.mavrl.multi_fb_model import MultiFeedbackTypeModel
+from vendor.mavrl.utils.math import log_var_to_std
+from vendor.mavrl.utils.torch_utils import get_model_device, to_numpy
 
 def vis_cartpole(
     fb_model: MultiFeedbackTypeModel,

@@ -1,7 +1,7 @@
 import gymnasium as gym
-from mavrl.envs.grid_env.env import GridEnv
-from mavrl.envs.chain_env.env import ChainEnv
-from mavrl.utils.gym import is_registered_gym_env
+from vendor.mavrl.envs.grid_env.env import GridEnv
+from vendor.mavrl.envs.chain_env.env import ChainEnv
+from vendor.mavrl.utils.gym import is_registered_gym_env
 
 def make_env(**kwargs) -> gym.Env:
     env_id = kwargs["env_id"]

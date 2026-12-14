@@ -19,7 +19,7 @@ from typing import Optional
 
 import wandb
 
-from mavrl_experiments.file_queue import FileTaskQueue
+from vendor.mavrl_experiments.file_queue import FileTaskQueue
 
 
 def get_worker_id() -> str:

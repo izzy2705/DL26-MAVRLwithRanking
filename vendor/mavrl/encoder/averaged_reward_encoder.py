@@ -8,9 +8,9 @@ import gymnasium as gym
 import torch
 from torch import nn
 
-from mavrl.encoder.feature_modules import MLPFeatureModule
-from mavrl.encoder.reward_encoder import BaseRewardEncoder, RewardEncoder
-from mavrl.utils.math import log_var_to_std
+from vendor.mavrl.encoder.feature_modules import MLPFeatureModule
+from vendor.mavrl.encoder.reward_encoder import BaseRewardEncoder, RewardEncoder
+from vendor.mavrl.utils.math import log_var_to_std
 
 
 class AveragedRewardEncoder(BaseRewardEncoder):

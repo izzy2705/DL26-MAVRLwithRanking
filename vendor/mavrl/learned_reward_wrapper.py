@@ -1,8 +1,8 @@
 import torch
 import gymnasium as gym
 from typing import Callable, Optional, Any
-from mavrl.encoder.reward_encoder import BaseRewardEncoder
-from mavrl.utils.torch_utils import get_model_device
+from vendor.mavrl.encoder.reward_encoder import BaseRewardEncoder
+from vendor.mavrl.utils.torch_utils import get_model_device
 
 class LearnedRewardWrapper(gym.Wrapper):
     

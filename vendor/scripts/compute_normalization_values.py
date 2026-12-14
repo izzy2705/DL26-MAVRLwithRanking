@@ -14,14 +14,14 @@ import numpy as np
 import json
 import gymnasium as gym
 from pathlib import Path
-from mavrl.envs.grid_env.env import GridEnv
-from mavrl.utils.tabular import q_opt
-from mavrl.evaluation.regret import (
+from vendor.mavrl.envs.grid_env.env import GridEnv
+from vendor.mavrl.utils.tabular import q_opt
+from vendor.mavrl.evaluation.regret import (
     value_under_policy,
     mean_return_non_tabular,
     UniformRandomPolicy,
 )
-from mavrl.utils.policies import create_policy
+from vendor.mavrl.utils.policies import create_policy
 
 
 def compute_uniform_policy_value(P: np.ndarray, R: np.ndarray, gamma: float) -> np.ndarray:

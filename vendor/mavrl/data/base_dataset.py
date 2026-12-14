@@ -23,8 +23,8 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset
 
-from mavrl.types import DataKey, FeedbackType
-from mavrl.utils.torch_utils import to_torch
+from vendor.mavrl.types import DataKey, FeedbackType
+from vendor.mavrl.utils.torch_utils import to_torch
 
 
 # ── Tensor-slicing helpers (used by cache load and post-cache slicing) ───────

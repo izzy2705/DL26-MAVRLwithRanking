@@ -27,7 +27,7 @@ from pathlib import Path
 
 import optuna
 
-from mavrl_experiments.optuna_search import compute_constraints
+from vendor.mavrl_experiments.optuna_search import compute_constraints
 
 optuna.logging.set_verbosity(optuna.logging.WARNING)
 

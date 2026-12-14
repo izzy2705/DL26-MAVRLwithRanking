@@ -44,21 +44,13 @@ Install Git and Python (Python 3.11 is suggested). Clone this repository or down
 ```bash
 git clone https://github.com/izzy2705/DL26-MAVRLwithRanking.git
 cd DL26-MAVRLwithRanking 
-python -m venv .venv
 ```
 
-Activate the virtual environment:
-
-**Windows (PowerShell)**
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-**Linux / macOS**
+Create and activate a virtual environment.
 
 ```bash
-source .venv/bin/activate
+conda create -n mavrl python=3.11
+conda activate mavrl
 ```
 
 Install dependencies from the repository root:

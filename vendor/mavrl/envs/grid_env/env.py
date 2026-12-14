@@ -1,9 +1,9 @@
 import gymnasium as gym
 from gymnasium import spaces
 import numpy as np
-from mavrl.envs.grid_env.actions import Action
-from mavrl.envs.grid_env.rewards import reward_factory, succ_state, to_flat_idx
-from mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.envs.grid_env.actions import Action
+from vendor.mavrl.envs.grid_env.rewards import reward_factory, succ_state, to_flat_idx
+from vendor.mavrl.envs.env_types import TabularEnv
 
 def construct_grid_env(
     grid_size: int,

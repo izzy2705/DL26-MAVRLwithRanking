@@ -14,12 +14,12 @@ import argparse
 
 import torch
 
-from mavrl.envs.make_env import make_env
-from mavrl.types import FeedbackType
-from mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
-from mavrl.utils.gym import get_act_dim, get_obs_dim
-from mavrl.utils.reproducibility import seed_everything
-from mavrl.utils.train_utils import _create_model
+from vendor.mavrl.envs.make_env import make_env
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
+from vendor.mavrl.utils.gym import get_act_dim, get_obs_dim
+from vendor.mavrl.utils.reproducibility import seed_everything
+from vendor.mavrl.utils.train_utils import _create_model
 
 from tests.repro._repro_helpers import state_dict_equal
 

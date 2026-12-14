@@ -26,8 +26,8 @@ import seaborn as sns
 from matplotlib.offsetbox import AnnotationBbox, OffsetImage
 from PIL import Image
 
-from mavrl_experiments.utils import compute_aggregated_metric
-from mavrl.visualization.feedback_palettes import FEEDBACK_PALETTE, HUE_ORDER_FULL
+from vendor.mavrl_experiments.utils import compute_aggregated_metric
+from vendor.mavrl.visualization.feedback_palettes import FEEDBACK_PALETTE, HUE_ORDER_FULL
 from scripts.transfer_data_helpers import load_transfer_data
 
 ICON_DIR = REPO_ROOT / "results" / "figures" / "fb_combo_tags_png"

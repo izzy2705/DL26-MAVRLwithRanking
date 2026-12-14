@@ -50,12 +50,12 @@ import torch
 
 optuna.logging.set_verbosity(optuna.logging.WARNING)
 
-from mavrl.encoder.averaged_reward_encoder import reconstruct_reward_encoder
-from mavrl.envs.make_env import make_env
-from mavrl.evaluation.epic import evaluate_epic_distance
-from mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
-from mavrl_experiments.camera_ready import list_model_paths
-from mavrl_experiments.optuna_search import load_env_config
+from vendor.mavrl.encoder.averaged_reward_encoder import reconstruct_reward_encoder
+from vendor.mavrl.envs.make_env import make_env
+from vendor.mavrl.evaluation.epic import evaluate_epic_distance
+from vendor.mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
+from vendor.mavrl_experiments.camera_ready import list_model_paths
+from vendor.mavrl_experiments.optuna_search import load_env_config
 from train import get_default_args
 
 

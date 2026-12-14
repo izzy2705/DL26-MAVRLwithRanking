@@ -1,7 +1,7 @@
 import numpy as np
 from numpy.typing import NDArray
-from mavrl.envs.grid_env.actions import Action, ACTION_DELTA
-from mavrl.utils.reward import Rs_to_Rsas, shape
+from vendor.mavrl.envs.grid_env.actions import Action, ACTION_DELTA
+from vendor.mavrl.utils.reward import Rs_to_Rsas, shape
 
 def convert_to_shift_and_axis(action_delta: NDArray):
     axis = np.argmax(np.abs(action_delta))

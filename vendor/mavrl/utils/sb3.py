@@ -5,7 +5,7 @@ import stable_baselines3 as sb3
 from stable_baselines3.common.callbacks import EvalCallback, CallbackList
 from stable_baselines3.common.monitor import Monitor
 
-from mavrl.true_reward_callback import TrueRewardCallback
+from vendor.mavrl.true_reward_callback import TrueRewardCallback
 
 
 def linear_schedule(initial_value: float) -> Callable[[float], float]:

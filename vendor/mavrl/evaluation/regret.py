@@ -2,16 +2,16 @@ import numpy as np
 import torch
 import gymnasium as gym
 from typing import Any, Callable, Dict, Optional
-from mavrl.multi_fb_model import MultiFeedbackTypeModel
-from mavrl.utils.tabular import q_opt
-from mavrl.utils.policies import PPOExpert, NeuralQValueModel, QValueExpert
-from mavrl.envs.env_types import TabularEnv
-from mavrl.encoder.reward_encoder import RewardEncoder
-from mavrl.utils.feature_transforms import get_feature_combinations
-from mavrl.utils.gym import rollout, get_discounted_return, get_undiscounted_return
-from mavrl.utils.torch_utils import to_numpy
-from mavrl.utils.sb3 import train_ppo
-from mavrl.utils.retrain_ppo_cli import default_retrain_ppo_settings
+from vendor.mavrl.multi_fb_model import MultiFeedbackTypeModel
+from vendor.mavrl.utils.tabular import q_opt
+from vendor.mavrl.utils.policies import PPOExpert, NeuralQValueModel, QValueExpert
+from vendor.mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.encoder.reward_encoder import RewardEncoder
+from vendor.mavrl.utils.feature_transforms import get_feature_combinations
+from vendor.mavrl.utils.gym import rollout, get_discounted_return, get_undiscounted_return
+from vendor.mavrl.utils.torch_utils import to_numpy
+from vendor.mavrl.utils.sb3 import train_ppo
+from vendor.mavrl.utils.retrain_ppo_cli import default_retrain_ppo_settings
 from joblib import Parallel, delayed
 
 

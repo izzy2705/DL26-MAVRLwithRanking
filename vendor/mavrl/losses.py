@@ -1,7 +1,7 @@
 import torch
 import torch.nn.functional as F
 
-from mavrl.utils.math import log_var_to_std
+from vendor.mavrl.utils.math import log_var_to_std
 
 
 def elbo_loss(negative_log_likelihood: torch.Tensor, kl_divergence: torch.Tensor, kl_weight: float = 1.0) -> torch.Tensor:

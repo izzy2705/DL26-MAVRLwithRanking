@@ -3,11 +3,11 @@ import numpy as np
 from numpy.typing import NDArray
 from typing import Any, Optional
 from abc import ABC, abstractmethod
-from mavrl.utils.tabular import q_opt
-from mavrl.utils.math import softmax
+from vendor.mavrl.utils.tabular import q_opt
+from vendor.mavrl.utils.math import softmax
 import stable_baselines3 as sb3
-from mavrl.envs.env_types import TabularEnv
-from mavrl.utils.torch_utils import get_model_device, to_numpy, to_torch
+from vendor.mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.utils.torch_utils import get_model_device, to_numpy, to_torch
 from stable_baselines3.common.utils import obs_as_tensor
 from pathlib import Path
 import torch

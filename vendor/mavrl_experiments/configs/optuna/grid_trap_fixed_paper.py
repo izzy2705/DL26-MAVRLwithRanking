@@ -4,7 +4,7 @@ See grid_cliff_fixed_paper.py for the rationale shared across all
 ``*_fixed_paper.py`` configs.
 """
 
-from mavrl_experiments.config_loader import load_optuna_config
+from vendor.mavrl_experiments.config_loader import load_optuna_config
 
 _base = load_optuna_config("grid_trap")
 

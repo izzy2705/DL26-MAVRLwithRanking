@@ -1,9 +1,9 @@
 import gymnasium as gym
-from mavrl.multi_fb_model import MultiFeedbackTypeModel
+from vendor.mavrl.multi_fb_model import MultiFeedbackTypeModel
 import numpy as np
 import torch
-from mavrl.utils.torch_utils import to_numpy
-from mavrl.visualization.unfold_tensor import unfold_tensor
+from vendor.mavrl.utils.torch_utils import to_numpy
+from vendor.mavrl.visualization.unfold_tensor import unfold_tensor
 import matplotlib.pyplot as plt
 from vsup import VSUP
 

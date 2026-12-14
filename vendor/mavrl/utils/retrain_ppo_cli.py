@@ -10,7 +10,7 @@ import argparse
 import json
 from typing import Any
 
-from mavrl.utils.sb3 import parse_schedule_string
+from vendor.mavrl.utils.sb3 import parse_schedule_string
 
 
 def add_retrain_ppo_arguments(parser: argparse.ArgumentParser) -> None:

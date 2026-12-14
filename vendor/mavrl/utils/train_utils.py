@@ -16,25 +16,25 @@ from pathlib import Path
 from typing import Optional, Callable, Any, Iterator
 from torch.utils.data import DataLoader
 
-from mavrl.evaluation.epic import evaluate_epic_distance
-from mavrl.evaluation.regret import compute_regret
-from mavrl.utils.retrain_ppo_cli import retrain_ppo_settings_from_args
-from mavrl.evaluation.spearmanr import evaluate_spearmanr
-from mavrl.multi_fb_model import MultiFeedbackTypeModel
-from mavrl.encoder.reward_encoder import RewardEncoder
-from mavrl.encoder.feature_modules import MLPFeatureModule
-from mavrl.feedback.make_nll import make_nll
-from mavrl.data.utils import derive_seed
-from mavrl.utils.logging import console_log_batch_metrics, losses_to_flat_dict
-from mavrl.losses import elbo_loss
-from mavrl.visualization.get_visualization import get_visualization
-from mavrl.visualization.grid_visualizer import vis_grid_occupancy
-from mavrl.visualization.rollout_gif import create_rollout_gif
-from mavrl.utils.policies import create_policy, EpsilonGreedyWrapper
-from mavrl.types import FeedbackType
-from mavrl.envs.grid_env.env import GridEnv
-from mavrl.envs.env_types import TabularEnv
-from mavrl.learned_reward_wrapper import LearnedRewardWrapper
+from vendor.mavrl.evaluation.epic import evaluate_epic_distance
+from vendor.mavrl.evaluation.regret import compute_regret
+from vendor.mavrl.utils.retrain_ppo_cli import retrain_ppo_settings_from_args
+from vendor.mavrl.evaluation.spearmanr import evaluate_spearmanr
+from vendor.mavrl.multi_fb_model import MultiFeedbackTypeModel
+from vendor.mavrl.encoder.reward_encoder import RewardEncoder
+from vendor.mavrl.encoder.feature_modules import MLPFeatureModule
+from vendor.mavrl.feedback.make_nll import make_nll
+from vendor.mavrl.data.utils import derive_seed
+from vendor.mavrl.utils.logging import console_log_batch_metrics, losses_to_flat_dict
+from vendor.mavrl.losses import elbo_loss
+from vendor.mavrl.visualization.get_visualization import get_visualization
+from vendor.mavrl.visualization.grid_visualizer import vis_grid_occupancy
+from vendor.mavrl.visualization.rollout_gif import create_rollout_gif
+from vendor.mavrl.utils.policies import create_policy, EpsilonGreedyWrapper
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl.envs.grid_env.env import GridEnv
+from vendor.mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.learned_reward_wrapper import LearnedRewardWrapper
 
 
 # =============================================================================

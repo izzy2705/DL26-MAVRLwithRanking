@@ -11,17 +11,17 @@ from numbers import Number
 
 import stable_baselines3 as sb3
 
-from mavrl.envs.env_types import TabularEnv
-from mavrl.envs.make_env import make_env
-from mavrl.utils.reproducibility import seed_everything
-from mavrl.utils.logging import console_log_eval_metrics
-from mavrl.types import FeedbackType
-from mavrl.utils.gym import get_obs_dim, get_act_dim
-from mavrl.utils.policies import TabularQValueModel, DQNQValueModel
-from mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
-from mavrl.data.make_dataset import make_dataset
-from mavrl.utils.retrain_ppo_cli import add_retrain_ppo_arguments
-from mavrl.utils.train_utils import (
+from vendor.mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.envs.make_env import make_env
+from vendor.mavrl.utils.reproducibility import seed_everything
+from vendor.mavrl.utils.logging import console_log_eval_metrics
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl.utils.gym import get_obs_dim, get_act_dim
+from vendor.mavrl.utils.policies import TabularQValueModel, DQNQValueModel
+from vendor.mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
+from vendor.mavrl.data.make_dataset import make_dataset
+from vendor.mavrl.utils.retrain_ppo_cli import add_retrain_ppo_arguments
+from vendor.mavrl.utils.train_utils import (
     get_git_commit_hash,
     validate_args,
     train_epoch,

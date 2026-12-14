@@ -15,7 +15,7 @@ import pytest
 import torch
 import torch.nn.functional as F
 
-from mavrl.feedback.pref import PreferenceModule, log_probs
+from vendor.mavrl.feedback.pref import PreferenceModule, log_probs
 
 
 # --------------------------------------------------------------------------- #

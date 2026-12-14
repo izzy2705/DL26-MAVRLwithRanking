@@ -10,7 +10,7 @@ A simple chain MDP: s0 -> s1 -> s2 -> ... -> s_{n-1} (terminal)
 import gymnasium as gym
 from gymnasium import spaces
 import numpy as np
-from mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.envs.env_types import TabularEnv
 
 
 # Action indices

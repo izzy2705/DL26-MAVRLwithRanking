@@ -2,7 +2,7 @@
 Consistent color palettes for feedback combination plots.
 
 Usage:
-    from mavrl.visualization.feedback_palettes import FEEDBACK_PALETTE, set_feedback_palette
+    from vendor.mavrl.visualization.feedback_palettes import FEEDBACK_PALETTE, set_feedback_palette
 
     # Option 1: Use palette dict directly with seaborn
     ax = sns.lineplot(data=df, x="x", y="y", hue="config.feedback_combo",

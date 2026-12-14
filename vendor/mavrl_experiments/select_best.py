@@ -12,11 +12,11 @@ from typing import Optional
 
 import pandas as pd
 
-from mavrl_experiments.utils import (
+from vendor.mavrl_experiments.utils import (
     load_experiment_data,
     apply_config_filters,
 )
-from mavrl_experiments.utils import (
+from vendor.mavrl_experiments.utils import (
     derive_feedback_combination,
     compute_aggregated_metric,
 )

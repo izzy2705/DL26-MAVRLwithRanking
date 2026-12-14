@@ -11,9 +11,9 @@ import numpy as np
 import pytest
 import torch
 
-from mavrl.feedback.stop import to_sample_inputs
-from mavrl.types import DataKey
-from mavrl.utils.policies import TabularQValueModel
+from vendor.mavrl.feedback.stop import to_sample_inputs
+from vendor.mavrl.types import DataKey
+from vendor.mavrl.utils.policies import TabularQValueModel
 
 
 def _segment(states, actions, valid):

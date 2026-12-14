@@ -25,8 +25,8 @@ from typing import Optional
 
 import wandb
 
-from mavrl_experiments.file_queue import FileTaskQueue
-from mavrl.utils.retrain_ppo_cli import merge_retrain_ppo_defaults_into_args
+from vendor.mavrl_experiments.file_queue import FileTaskQueue
+from vendor.mavrl.utils.retrain_ppo_cli import merge_retrain_ppo_defaults_into_args
 
 
 def get_worker_id() -> str:

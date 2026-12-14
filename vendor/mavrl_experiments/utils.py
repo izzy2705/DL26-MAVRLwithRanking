@@ -4,8 +4,8 @@ import pandas as pd
 import numpy as np
 import json
 from pathlib import Path
-from mavrl.types import FeedbackType
-from mavrl_experiments.file_queue import FileTaskQueue, ExperimentStatus
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl_experiments.file_queue import FileTaskQueue, ExperimentStatus
 
 
 # Supported aggregation methods

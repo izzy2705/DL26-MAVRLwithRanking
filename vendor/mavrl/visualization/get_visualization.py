@@ -1,17 +1,17 @@
 import gymnasium as gym
 from numpy.typing import NDArray
 from torch.utils.data import DataLoader
-from mavrl.envs.grid_env.env import GridEnv
-from mavrl.envs.chain_env.env import ChainEnv
-from mavrl.multi_fb_model import MultiFeedbackTypeModel
-from mavrl.utils.policies import Expert
-from mavrl.visualization.acrobot_visualizer import vis_acrobot
-from mavrl.visualization.cartpole_visualizer import vis_cartpole
-from mavrl.visualization.grid_visualizer import vis_grid_env
-from mavrl.visualization.chain_visualizer import vis_chain_env
-from mavrl.visualization.lunarlander_visualizer2 import vis_lunarlander as vis_lunarlander2
-from mavrl.visualization.mountaincar_visualizer import vis_mountaincar
-from mavrl.utils.gym import get_env_name
+from vendor.mavrl.envs.grid_env.env import GridEnv
+from vendor.mavrl.envs.chain_env.env import ChainEnv
+from vendor.mavrl.multi_fb_model import MultiFeedbackTypeModel
+from vendor.mavrl.utils.policies import Expert
+from vendor.mavrl.visualization.acrobot_visualizer import vis_acrobot
+from vendor.mavrl.visualization.cartpole_visualizer import vis_cartpole
+from vendor.mavrl.visualization.grid_visualizer import vis_grid_env
+from vendor.mavrl.visualization.chain_visualizer import vis_chain_env
+from vendor.mavrl.visualization.lunarlander_visualizer2 import vis_lunarlander as vis_lunarlander2
+from vendor.mavrl.visualization.mountaincar_visualizer import vis_mountaincar
+from vendor.mavrl.utils.gym import get_env_name
 
 def get_visualization(
     env: gym.Env,

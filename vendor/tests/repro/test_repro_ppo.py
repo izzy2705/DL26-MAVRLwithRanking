@@ -33,7 +33,7 @@ import stable_baselines3 as sb3
 import torch
 from stable_baselines3.common.vec_env import DummyVecEnv
 
-from mavrl.utils.reproducibility import seed_everything
+from vendor.mavrl.utils.reproducibility import seed_everything
 
 from tests.repro._repro_helpers import state_dict_equal
 

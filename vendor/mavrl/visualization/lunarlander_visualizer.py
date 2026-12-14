@@ -2,13 +2,13 @@ import torch
 import numpy as np
 import matplotlib.pyplot as plt
 import gymnasium as gym
-from mavrl.multi_fb_model import MultiFeedbackTypeModel
-from mavrl.utils.math import log_var_to_std
-from mavrl.utils.torch_utils import get_model_device, to_numpy
+from vendor.mavrl.multi_fb_model import MultiFeedbackTypeModel
+from vendor.mavrl.utils.math import log_var_to_std
+from vendor.mavrl.utils.torch_utils import get_model_device, to_numpy
 from tqdm import tqdm
-from mavrl.data.demonstration_dataset import DemonstrationDataset
+from vendor.mavrl.data.demonstration_dataset import DemonstrationDataset
 from torch.utils.data import DataLoader
-from mavrl.types import DataKey
+from vendor.mavrl.types import DataKey
 
 
 def vis_lunarlander(

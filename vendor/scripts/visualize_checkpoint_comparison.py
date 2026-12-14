@@ -49,14 +49,14 @@ plt.rcParams['font.family'] = 'serif'
 plt.rcParams['font.serif'] = ['Times New Roman', 'Times', 'DejaVu Serif']
 plt.rcParams['mathtext.fontset'] = 'stix'  # Use STIX fonts for math (similar to Times)
 
-from mavrl.envs.make_env import make_env
-from mavrl.encoder.reward_encoder import RewardEncoder
-from mavrl.encoder.feature_modules import MLPFeatureModule
-from mavrl.utils.math import log_var_to_std
-from mavrl.utils.torch_utils import to_numpy, get_device
-from mavrl.utils.feature_transforms import get_feature_combinations, get_act_transform, get_obs_transform
-from mavrl.utils.gym import get_obs_dim, get_act_dim
-from mavrl.visualization.hinton import (
+from vendor.mavrl.envs.make_env import make_env
+from vendor.mavrl.encoder.reward_encoder import RewardEncoder
+from vendor.mavrl.encoder.feature_modules import MLPFeatureModule
+from vendor.mavrl.utils.math import log_var_to_std
+from vendor.mavrl.utils.torch_utils import to_numpy, get_device
+from vendor.mavrl.utils.feature_transforms import get_feature_combinations, get_act_transform, get_obs_transform
+from vendor.mavrl.utils.gym import get_obs_dim, get_act_dim
+from vendor.mavrl.visualization.hinton import (
     MINIGRID_COLORS,
     draw_hinton_diagram,
     draw_minigrid_background,

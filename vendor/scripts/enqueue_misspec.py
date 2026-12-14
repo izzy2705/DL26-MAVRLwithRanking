@@ -34,8 +34,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
-from mavrl_experiments.config_loader import load_optuna_config
-from mavrl_experiments.file_queue import FileTaskQueue
+from vendor.mavrl_experiments.config_loader import load_optuna_config
+from vendor.mavrl_experiments.file_queue import FileTaskQueue
 
 ENVS = ["grid_cliff", "grid_sparse", "grid_trap"]
 

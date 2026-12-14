@@ -16,7 +16,7 @@ from plotly.subplots import make_subplots
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-from mavrl_experiments.utils import (
+from vendor.mavrl_experiments.utils import (
     AGGREGATE_METHODS,
     load_experiment_data,
     get_available_metrics,

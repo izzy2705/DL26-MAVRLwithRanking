@@ -1,7 +1,7 @@
 import torch
 from torch import nn
 from typing import Optional
-from mavrl.utils.math import log_var_to_std
+from vendor.mavrl.utils.math import log_var_to_std
 from abc import ABC, abstractmethod
 
 class BaseRewardEncoder(nn.Module, ABC):

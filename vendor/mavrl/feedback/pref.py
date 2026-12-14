@@ -6,10 +6,10 @@ import gymnasium as gym
 import torch
 import torch.nn.functional as F
 
-from mavrl.feedback.base import FeedbackModule
-from mavrl.feedback._aggregate import aggregate_rewards
-from mavrl.types import Trajectory
-from mavrl.utils.policies import Expert
+from vendor.mavrl.feedback.base import FeedbackModule
+from vendor.mavrl.feedback._aggregate import aggregate_rewards
+from vendor.mavrl.types import Trajectory
+from vendor.mavrl.utils.policies import Expert
 
 
 def build_queries(

@@ -24,20 +24,20 @@ import sys
 import time
 from pathlib import Path
 
-from mavrl_experiments.config_loader import load_experiment_config
+from vendor.mavrl_experiments.config_loader import load_experiment_config
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from train import get_default_args
-from mavrl.data.cache import compute_cache_key, _FEEDBACK_PREFIX
-from mavrl.data.make_dataset import make_dataset
-from mavrl.envs.make_env import make_env
-from mavrl.types import FeedbackType
-from mavrl.utils.reproducibility import seed_everything
-from mavrl.utils.train_utils import _create_policies, validate_args
-from mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
-from mavrl.utils.policies import TabularQValueModel, DQNQValueModel
-from mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.data.cache import compute_cache_key, _FEEDBACK_PREFIX
+from vendor.mavrl.data.make_dataset import make_dataset
+from vendor.mavrl.envs.make_env import make_env
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl.utils.reproducibility import seed_everything
+from vendor.mavrl.utils.train_utils import _create_policies, validate_args
+from vendor.mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
+from vendor.mavrl.utils.policies import TabularQValueModel, DQNQValueModel
+from vendor.mavrl.envs.env_types import TabularEnv
 import stable_baselines3 as sb3
 
 

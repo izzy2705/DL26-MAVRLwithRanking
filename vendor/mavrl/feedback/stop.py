@@ -6,9 +6,9 @@ import numpy as np
 import torch
 from numpy.typing import NDArray
 
-from mavrl.feedback.base import FeedbackModule
-from mavrl.types import DataKey, Trajectory
-from mavrl.utils.policies import Expert
+from vendor.mavrl.feedback.base import FeedbackModule
+from vendor.mavrl.types import DataKey, Trajectory
+from vendor.mavrl.utils.policies import Expert
 
 
 def to_sample_inputs(

@@ -1,1 +1,1 @@
-from mavrl.envs.chain_env.env import ChainEnv
+from vendor.mavrl.envs.chain_env.env import ChainEnv

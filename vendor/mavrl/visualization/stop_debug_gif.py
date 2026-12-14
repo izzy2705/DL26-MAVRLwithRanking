@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 from matplotlib.animation import FuncAnimation, PillowWriter
 
-from mavrl.types import Trajectory, DataKey
+from vendor.mavrl.types import Trajectory, DataKey
 
 # Action arrows for visualization
 ACTION_ARROWS = {

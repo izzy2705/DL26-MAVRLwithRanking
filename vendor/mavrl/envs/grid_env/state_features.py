@@ -1,5 +1,5 @@
 import numpy as np
-from mavrl.utils.feature_transforms import to_one_hot
+from vendor.mavrl.utils.feature_transforms import to_one_hot
 
 
 def state_feature_factory(feature_type: str, grid_size: int, n_dct_basis_fns: int, **kwargs) -> np.ndarray:

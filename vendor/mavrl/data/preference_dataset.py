@@ -4,16 +4,16 @@ import gymnasium as gym
 import numpy as np
 import torch
 
-from mavrl.data.base_dataset import BaseFeedbackDataset, _slice_data
-from mavrl.data.diagnostics import (
+from vendor.mavrl.data.base_dataset import BaseFeedbackDataset, _slice_data
+from vendor.mavrl.data.diagnostics import (
     print_preference_pair_diagnostics,
     print_preference_stats,
 )
-from mavrl.feedback.pref import build_queries as build_preference_queries
-from mavrl.feedback.pref import sample as sample_preferences
-from mavrl.types import DataKey, FeedbackType
-from mavrl.utils.policies import Expert
-from mavrl.utils.torch_utils import to_torch
+from vendor.mavrl.feedback.pref import build_queries as build_preference_queries
+from vendor.mavrl.feedback.pref import sample as sample_preferences
+from vendor.mavrl.types import DataKey, FeedbackType
+from vendor.mavrl.utils.policies import Expert
+from vendor.mavrl.utils.torch_utils import to_torch
 
 
 class PreferenceDataset(BaseFeedbackDataset):

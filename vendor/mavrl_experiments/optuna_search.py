@@ -40,7 +40,7 @@ import numpy as np
 import optuna
 
 from train import run_experiment, get_default_args
-from mavrl_experiments.config_loader import load_optuna_config, list_configs
+from vendor.mavrl_experiments.config_loader import load_optuna_config, list_configs
 
 
 SAMPLE_COUNT_KEYS = {

@@ -1,6 +1,6 @@
 import numpy as np
-from mavrl.utils.gym import get_undiscounted_return
-from mavrl.types import DataKey, Trajectory
+from vendor.mavrl.utils.gym import get_undiscounted_return
+from vendor.mavrl.types import DataKey, Trajectory
 
 
 def print_preference_stats(prefs: list[Trajectory], name: str) -> None:

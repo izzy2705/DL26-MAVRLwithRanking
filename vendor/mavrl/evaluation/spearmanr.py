@@ -4,8 +4,8 @@ from scipy.stats import spearmanr
 from numpy.typing import NDArray
 from torch.utils.data import DataLoader
 
-from mavrl.encoder.reward_encoder import BaseRewardEncoder
-from mavrl.types import DataKey
+from vendor.mavrl.encoder.reward_encoder import BaseRewardEncoder
+from vendor.mavrl.types import DataKey
 
 
 def spearman_correlation(R_true: NDArray, R_est: NDArray) -> float:

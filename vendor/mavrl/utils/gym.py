@@ -1,9 +1,9 @@
 import gymnasium as gym
 from typing import Callable, Optional
 import numpy as np
-from mavrl.utils.policies import Expert
-from mavrl.types import DataKey, Trajectory
-from mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.utils.policies import Expert
+from vendor.mavrl.types import DataKey, Trajectory
+from vendor.mavrl.envs.env_types import TabularEnv
 
 
 def rollout(

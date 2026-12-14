@@ -1,5 +1,5 @@
 import numpy as np
-from mavrl.types import FeedbackType as F, DataKey as D
+from vendor.mavrl.types import FeedbackType as F, DataKey as D
 from seminar.frozen_lake import Lake
 from seminar.feedback_data import TYPES, make_bank
 from seminar.trainer import train

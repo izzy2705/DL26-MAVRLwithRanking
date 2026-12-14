@@ -3,7 +3,7 @@ import argparse
 import csv
 from pathlib import Path
 import pandas as pd
-from mavrl.types import FeedbackType as F
+from vendor.mavrl.types import FeedbackType as F
 from seminar.frozen_lake import Lake
 from seminar.feedback_data import TYPES, MAX_BUDGET, make_bank
 from seminar.trainer import train

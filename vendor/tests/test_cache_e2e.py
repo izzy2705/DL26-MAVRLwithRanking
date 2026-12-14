@@ -17,13 +17,13 @@ from pathlib import Path
 
 import torch
 
-from mavrl.data.make_dataset import make_dataset
-from mavrl.envs.make_env import make_env
-from mavrl.types import FeedbackType, DataKey
-from mavrl.utils.reproducibility import seed_everything
-from mavrl.utils.train_utils import _create_policies, validate_args
-from mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
-from mavrl.utils.policies import TabularQValueModel
+from vendor.mavrl.data.make_dataset import make_dataset
+from vendor.mavrl.envs.make_env import make_env
+from vendor.mavrl.types import FeedbackType, DataKey
+from vendor.mavrl.utils.reproducibility import seed_everything
+from vendor.mavrl.utils.train_utils import _create_policies, validate_args
+from vendor.mavrl.utils.feature_transforms import get_act_transform, get_obs_transform
+from vendor.mavrl.utils.policies import TabularQValueModel
 
 
 def make_args(**overrides) -> argparse.Namespace:

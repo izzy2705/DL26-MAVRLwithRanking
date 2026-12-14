@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from typing import Any, Callable, Optional, Union
 from tqdm import tqdm
 
-from mavrl_experiments.file_queue import FileTaskQueue, compute_config_hash
+from vendor.mavrl_experiments.file_queue import FileTaskQueue, compute_config_hash
 
 
 @dataclass

@@ -2,10 +2,10 @@ import numpy as np
 import torch
 from typing import Optional
 from numpy.typing import NDArray
-from mavrl.envs.env_types import TabularEnv
-from mavrl.encoder.reward_encoder import RewardEncoder
-from mavrl.utils.feature_transforms import get_feature_combinations
-from mavrl.utils.torch_utils import to_numpy
+from vendor.mavrl.envs.env_types import TabularEnv
+from vendor.mavrl.encoder.reward_encoder import RewardEncoder
+from vendor.mavrl.utils.feature_transforms import get_feature_combinations
+from vendor.mavrl.utils.torch_utils import to_numpy
 
 def canonically_shaped_reward(R_sas: NDArray, gamma: float, d_S: Optional[NDArray] = None, d_A: Optional[NDArray] = None) -> NDArray:
     """

@@ -4,12 +4,12 @@ import gymnasium as gym
 import numpy as np
 import torch
 
-from mavrl.data.base_dataset import BaseFeedbackDataset, _slice_data
-from mavrl.data.diagnostics import print_stop_diagnostics, print_stop_stats
-from mavrl.feedback.stop import build_queries, sample, to_sample_inputs
-from mavrl.types import DataKey, FeedbackType, Trajectory
-from mavrl.utils.policies import Expert, QValueModel, TabularQValueModel
-from mavrl.utils.torch_utils import to_torch
+from vendor.mavrl.data.base_dataset import BaseFeedbackDataset, _slice_data
+from vendor.mavrl.data.diagnostics import print_stop_diagnostics, print_stop_stats
+from vendor.mavrl.feedback.stop import build_queries, sample, to_sample_inputs
+from vendor.mavrl.types import DataKey, FeedbackType, Trajectory
+from vendor.mavrl.utils.policies import Expert, QValueModel, TabularQValueModel
+from vendor.mavrl.utils.torch_utils import to_torch
 
 
 class StopDataset(BaseFeedbackDataset):

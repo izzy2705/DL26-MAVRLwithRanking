@@ -1,12 +1,12 @@
 from pathlib import Path
 from typing import Optional
 import torch
-from mavrl.data.preference_dataset import PreferenceDataset
-from mavrl.data.demonstration_dataset import DemonstrationDataset
-from mavrl.data.rating_dataset import RatingDataset
-from mavrl.data.stop_dataset import StopDataset
-from mavrl.data.utils import derive_seed
-from mavrl.data.cache import (
+from vendor.mavrl.data.preference_dataset import PreferenceDataset
+from vendor.mavrl.data.demonstration_dataset import DemonstrationDataset
+from vendor.mavrl.data.rating_dataset import RatingDataset
+from vendor.mavrl.data.stop_dataset import StopDataset
+from vendor.mavrl.data.utils import derive_seed
+from vendor.mavrl.data.cache import (
     compute_cache_key,
     save_dataset_to_cache,
     load_dataset_from_cache,
@@ -14,8 +14,8 @@ from mavrl.data.cache import (
     _slice_data,
     slide_demo_data,
 )
-from mavrl.types import FeedbackType
-from mavrl.utils.policies import QValueModel
+from vendor.mavrl.types import FeedbackType
+from vendor.mavrl.utils.policies import QValueModel
 from torch.utils.data import DataLoader
 
 def make_dataset(

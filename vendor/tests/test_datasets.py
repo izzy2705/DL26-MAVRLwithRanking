@@ -12,11 +12,11 @@ import numpy as np
 import pytest
 import torch
 
-from mavrl.data.demonstration_dataset import DemonstrationDataset
-from mavrl.data.preference_dataset import PreferenceDataset
-from mavrl.data.rating_dataset import RatingDataset
-from mavrl.data.stop_dataset import StopDataset
-from mavrl.types import DataKey, FeedbackType
+from vendor.mavrl.data.demonstration_dataset import DemonstrationDataset
+from vendor.mavrl.data.preference_dataset import PreferenceDataset
+from vendor.mavrl.data.rating_dataset import RatingDataset
+from vendor.mavrl.data.stop_dataset import StopDataset
+from vendor.mavrl.types import DataKey, FeedbackType
 
 
 DEVICE = "cpu"

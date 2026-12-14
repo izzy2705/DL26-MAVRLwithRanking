@@ -6,7 +6,7 @@ search space (reward-model td/kl/lr/batch_size/IW + PPO retraining hparams)
 is inherited from lunar_lander_v3.py.
 """
 
-from mavrl_experiments.config_loader import load_optuna_config
+from vendor.mavrl_experiments.config_loader import load_optuna_config
 
 _base = load_optuna_config("lunar_lander_v3")
 

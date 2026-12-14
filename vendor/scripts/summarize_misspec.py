@@ -22,7 +22,7 @@ import pandas as pd
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
-from mavrl_experiments.utils import compute_aggregated_metric, load_experiment_data
+from vendor.mavrl_experiments.utils import compute_aggregated_metric, load_experiment_data
 
 ENVS = ["grid_cliff", "grid_sparse", "grid_trap"]
 
