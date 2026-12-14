@@ -70,7 +70,7 @@ python -m pip install -r requirements.txt
 
 All MAVRL imports use the vendored package (`vendor`). Run all commands from the repository root. Do not install an unrelated MAVRL package from PyPI. The complete vendored upstream package is required.
 
-Run the tests before starting experiments:
+Run the tests before starting experiments. The expected runtime is **5 seconds**:
 
 ```bash
 python -m pytest seminar/tests -v
@@ -86,17 +86,17 @@ From the repository root, with the virtual environment activated, run:
 python run_experiments.py
 ```
 
-To recreate the results in the slides run:
+This recreates the results in the slides. For the results with slippery enabled run:
 
 ```bash
-python run_experiments.py --steps 300
+python run_experiments.py --slippery
 ```
 
 | Parameter | Default | Description |
 | --- | --- | --- |
 | `--seeds` | 10 | Number of independent seeds |
 | `--seed-start` | 0 | First seed |
-| `--steps` | 180 | Optimizer steps per run |
+| `--steps` | 300 | Optimizer steps per run |
 | `--total` | 300 | Target annotation or trajectory budget, depending on configuration |
 | `--ks` | 3 5 | Number of trajectories per ranking |
 | `--td-weight` | 0.01 | TD regularization weight |
@@ -104,6 +104,17 @@ python run_experiments.py --steps 300
 | `--slippery` | disabled | Enable stochastic FrozenLake transitions |
 
 The default experiment schedules 100 training runs (10 configurations per seed). Feedback budgets are seeded and reused across configurations for paired comparisons. The maximum budget is 200 annotations per modality and configurations exceeding it are skipped.
+
+### Expected runtime
+
+The complete experiment suite with the default configuration takes approximately **8 minutes** on a CPU. Same goes for the default configuration when slippery is enabled.
+
+The runtime depends on the number of seeds, optimizer steps, ranking sizes, and available computational resources.
+
+**Reference hardware:**
+- CPU: Intel Core i5-1155G7
+- RAM: 16 GB
+- GPU: Not required
 
 ### Compared configurations
 
@@ -147,6 +158,14 @@ Open the local URL printed by Streamlit (typically http://localhost:8501).
 5. Click **Lets gooo** to train and evaluate fresh models on CPU.
 
 The application displays success, failure and timeout probabilities, ground-truth return, training time, reward mean and conditional standard deviation heatmaps, the planned policy and the training objective. It also retains the previous run for comparison. The displayed standard deviations are not calibrated uncertainty estimates.
+
+### Expected runtime
+
+Training and evaluation within the Streamlit application depend heavily on the chosen feedback budgets, number of trajectories and optimizer steps. For a minimal configuration with only stops enabled at a budget of 5 and 50 optimizer steps the runtime is **0.3 seconds** and for the maximum configuration with every feedback type enabled, 200 annotations per type and 1500 optimizer steps it takes approximately **137 seconds** and the training with pairwise conversions **110 seconds**.
+
+Reasonable configurations (every feedback-type enabled, budget for each feedback: 40-80, 300 optimizer steps) take approximately **10-15 seconds**. When the pairwise comparison is enabled, two separate models are trained, increasing the runtime approximately **9 seconds**.
+
+All training is performed on the CPU.
 
 The web application is intended for interactive exploration. Use `run_experiments.py` for the systematic multi-seed comparison and CSV export.
 

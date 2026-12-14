@@ -12,7 +12,7 @@ from seminar.evaluation import evaluate, oracle, random_return
 p = argparse.ArgumentParser()
 p.add_argument('--seeds', type=int, default=10, help='number of seeds')
 p.add_argument('--seed-start', type=int, default=0, help='first seed (seeds = start .. start+seeds-1)')
-p.add_argument('--steps', type=int, default=180)
+p.add_argument('--steps', type=int, default=300)
 p.add_argument('--total', type=int, default=300, help='total annotation / trajectory budget')
 p.add_argument('--ks', type=int, nargs='+', default=[3, 5], help='trajectories per ranking')
 p.add_argument('--td-weight', type=float, default=0.01)
